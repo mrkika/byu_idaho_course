@@ -1,0 +1,120 @@
+Course link: https://byui-cse.github.io/cse110-ww-course/index.html
+
+COURSE STRUCTURE
+Week 01 - Input and Output
+EXERCISE 01: ID Badge Generator
+    Write a program to prompt the user for the following: First name, Last name, Email Address, Phone Number, Job Title and ID Number
+    Then you should display the information back in this format:
+    ----------------------------------------
+    [LAST NAME], [first name]
+    [Job title]
+    ID: [id number]
+
+    [email address]
+    [phone number]
+    ----------------------------------------
+    In addition to the spacing and punctuation shown above, you must implement the following requirements:
+    The last name should be converted from whatever the user types to be displayed in ALL CAPS.
+    The job title should be displayed so that the first letter is capitalized.
+    The email address should be displayed in all lowercase.
+
+EXERCISE 02: MAD LIBS: Clever Stories
+    For this assignment, you will implement a program that asks the user for a series of words and then displays 
+    the story with the user's words inserted into the appropriate places.
+    The program should begin by asking the user for each of the words. It should then, fill those words into the appropriate places in the story.
+    To begin, please use the following story:
+
+The other day, I was really in trouble. It all started when I saw a very
+[adjective] [animal] [verb] down the hallway. "[exclamation]!" I yelled. But all
+I could think to do was to [verb] over and over. Miraculously,
+that caused it to stop, but not before it tried to [verb]
+right in front of my family.
+
+    Make sure to match the punctuation and spacing of the original story exactly (for example, you should not put your words on their own line, 
+    they should fit naturally into the story).
+    Also, make it so that the "exclamation" word is automatically capitalized, because it starts a new sentence.
+
+Sample Output
+Here is an example of how your program might work:
+Please enter the following:
+adjective: happy
+animal: zebra
+verb: sneeze
+exclamation: hooray
+verb: read
+verb: drive
+
+Your story is:
+The other day, I was really in trouble. It all started when I saw a very
+happy zebra sneeze down the hallway. "Hooray!" I yelled. But all
+I could think to do was to read over and over. Miraculously,
+that caused it to stop, but not before it tried to drive
+right in front of my family. 
+
+Week 02 - Variables and Expressions
+Activity Instructions
+For this assignment, you will practice several different examples, but they should all be part of the same program.
+Exercise 01:
+    Write a program that does the following:
+    Prompt the user for their age. Convert it to a number, add one to it, and tell them how old they will be on their next birthday.
+    Prompt the user for the number of egg cartons they have. Assume each carton holds 12 eggs, multiply their number by 12, 
+    and display the total number of eggs.
+    Prompt the user for a number of cookies and a number of people. Then, divide the number of cookies by the number of people to determine 
+    how many cookies each person gets.
+    Here is an example of the tasks when run:
+
+    How old are you? 25
+    On your next birthday, you will be 26
+    How many egg cartons do you have? 3
+    You have 36 eggs
+    How many cookies do you have? 18
+    How many people are there? 8
+    Each person may have 2.25 cookies
+Assignment
+    Write a program to convert from Fahrenheit to Celsius. Display the result to one decimal place of precision.
+
+    To convert degrees in Fahrenheit to Celsius you need to subtract 32 from the Fahrenheit amount and then multiply it by the fraction 5/9.
+
+    Here is an example of the program when it runs:
+    What is the temperature in Fahrenheit? 81
+    The temperature in Celsius is 27.2 degrees.
+    Another example is:
+
+    What is the temperature in Fahrenheit? 12
+    The temperature in Celsius is -11.1 degrees.
+Assignment
+    Write a program to compute the areas of three different shapes: a square, a rectangle, and a circle. Prompt for the necessary information, 
+    then compute and display the area, as follows:
+
+    Square—The area is the length of a side squared.
+    Rectangle—The area is the length multiplied by the width.
+    Circle—The area is Pi (approximately 3.14) multiplied by the radius squared.
+    Make sure that your program can appropriately handle decimal values as well as whole numbers.
+
+    An example run of the program might look something like the following:
+    What is the length of a side of the square? 5
+    The area of the square is: 25.0
+    What is the length of rectangle? 6
+    What is the width of the rectangle? 7
+    The area of the rectangle is: 42.0
+    What is the radius of the circle? 5
+    The area of the circle is: 78.5
+PROJECT
+    Programs can obtain information from users and then combine those values to compute meaningful results. 
+    In this assignment, you will write a program to calculate the price of a meal.
+
+
+
+Week 03 - Decisions
+
+
+Week 04 - Loops
+
+
+Week 05 - Lists
+
+
+Week 06 - Files
+
+
+Week 07 - Functions
